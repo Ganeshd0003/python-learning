@@ -4,7 +4,7 @@ passs = "ganesh"
 
 while True:
     password = input("Enter password\n")
-    if password == passs:
+    if password.strip() == passs:
         print("Correct Password")
         break
     else:
