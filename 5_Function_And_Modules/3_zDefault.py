@@ -1,4 +1,7 @@
-def gree(name = "Guest"):
-    print(f"Hello {name}")
+def greet(name="Guest"):
+    return f"Hello {name}"
 
-print(gree("Ganesh"))
+
+print(greet("Ganesh"))
+
+print(greet())
